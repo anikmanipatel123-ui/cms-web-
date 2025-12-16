@@ -1,0 +1,129 @@
+PART 1 — WHAT THIS PROJECT IS (FOR REPLIT CONTEXT)
+
+Project name: CMS Basti
+Type: Frontend-only school management system (HTML/CSS/JS)
+No backend yet (all navigation is client-side redirects)
+
+Pages you already have
+
+Student Login (animated, glassmorphism)
+
+Student Dashboard (sidebar, sections, SPA-style views)
+
+Teacher Login
+
+Teacher Dashboard (advanced admin UI)
+
+Teachers listing page
+
+PART 2 — FILE STRUCTURE (VERY IMPORTANT)
+
+Tell Replit AI to create exactly this structure:
+
+/
+├── INDEX.HTML
+├── dashboard.html
+├── teacher-login.html
+├── teacher-dashboard-fixed.html
+├── teachers.html
+
+
+⚠️ All files are standalone HTML
+
+CSS is inside <style>
+
+JS is inside <script>
+
+Uses CDN fonts & icons only
+
+PART 3 — MASTER PROMPT FOR REPLIT AI
+
+👉 COPY–PASTE THIS INTO REPLIT AI CHAT
+
+You are recreating an existing frontend project called "CMS Basti".
+
+GOAL:
+Rebuild the website EXACTLY like described below.
+Do not simplify.
+Do not redesign.
+Do not remove animations or UI complexity.
+
+TECH STACK:
+- Pure HTML, CSS, JavaScript
+- No frameworks
+- No backend
+- Client-side navigation using window.location.href
+- All CSS inside <style>
+- All JS inside <script>
+
+FILES TO CREATE:
+
+1) INDEX.HTML
+- Student login & signup UI
+- Dark animated gradient background
+- Glassmorphism container
+- Sliding overlay animation (sign in / sign up)
+- Neon green accent (#00FFC6)
+- Font: Poppins
+- Icons: Font Awesome CDN
+- "Are you a Teacher? Login Here" link → teacher-login.html
+- On student login submit → redirect to dashboard.html
+
+2) dashboard.html (Student Dashboard)
+- Sidebar with icons (Dashboard, Classes, Homework, Timetable, Results, Settings, Fees)
+- SPA-style sections using JS (show/hide sections)
+- Animated gradient background
+- Glass cards
+- Stats cards, activity list, timetable table, results table
+- Logout icon → redirect to INDEX.HTML
+- Fully responsive (mobile bottom navigation)
+
+3) teacher-login.html
+- Dark minimal login page
+- Teacher ID + Password fields
+- On submit → redirect to teacher-dashboard-fixed.html
+- Glassmorphism card
+- Neon accent button
+
+4) teacher-dashboard-fixed.html
+- Advanced admin dashboard
+- Collapsible sidebar (icons expand on hover)
+- Multiple views:
+  - Dashboard
+  - Manage Data
+  - Students
+  - Teachers
+  - Classes
+  - Attendance
+  - Reports
+- Switch views using JavaScript (no page reload)
+- Tables, forms, badges, cards
+- Light main area + dark sidebar
+- Professional admin UI
+
+5) teachers.html
+- Simple teacher login page
+- Uses JS redirect logic
+- Keep it consistent with CMS branding
+
+STRICT RULES:
+- Match UI complexity and layout, not a simplified version
+- Use realistic dummy data
+- Use smooth transitions and hover effects
+- Do NOT introduce backend or authentication
+- Everything must work by opening HTML files only
+
+OUTPUT:
+- Create all files with full code
+- Do not say “existing code”
+- Write complete working HTML for each file
+
+PART 4 — AFTER REPLIT GENERATES CODE
+
+Click Run
+
+Open INDEX.HTML
+
+Test flows:
+
+Student login → dashbo
